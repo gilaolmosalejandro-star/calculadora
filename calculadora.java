@@ -8,6 +8,7 @@ void main(){
     int opcion=sc.nextInt();
     sc.nextLine();
     System.out.println("La opcion es "+opcion);
+    System.out.println("Me aburro");
     
     sc.close();
 }
